@@ -1,0 +1,3 @@
+com\example\serviceclient\CarFeignClient.class
+com\example\serviceclient\ServiceClientApplication.class
+com\example\serviceclient\ClientController.class
